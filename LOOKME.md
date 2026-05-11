@@ -44,4 +44,5 @@ built on n8n, Redis, Docker, and Caddy. Designed as a publishable technical refe
 
 ---
 
-*Author: Ali Boussecsou — [ali-n8n.com](https://ali-n8n.com) · [@boussecsou](https://github.com/boussecsou)*
+**Nexora**
+  [GitHub @NexoraTech9242](https://github.com/NexoraTech9242)

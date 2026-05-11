@@ -4,4 +4,4 @@
 
 It takes one click and helps others discover this reference.
 
-→ **[Star this repo](https://github.com/boussecsou/shopify-order-n8n-automation)**
+→ **[Star this repo](https://github.com/NexoraTech9242/shopify-order-n8n-automation)**

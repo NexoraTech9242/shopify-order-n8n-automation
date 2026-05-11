@@ -151,7 +151,7 @@ Schedule Trigger (every 30min)
 
 ```bash
 # 1. Clone
-git clone https://github.com/boussecsou/shopify-order-n8n-automation.git
+git clone https://github.com/NexoraTech9242/shopify-order-n8n-automation.git
 cd shopify-order-n8n-automation
 
 # 2. Configure
@@ -532,8 +532,8 @@ the automation community.
 
 ## Author
 
-**Ali Boussecsou**
-[ali-n8n.com](https://ali-n8n.com) · [GitHub @boussecsou](https://github.com/boussecsou)
+**Nexora**
+  [GitHub @NexoraTech9242](https://github.com/NexoraTech9242)
 
 ---
 
